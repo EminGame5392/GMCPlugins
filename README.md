@@ -1,59 +1,46 @@
+<!-- Copyright (c) 2026 gortex — https://gortex.xyz — https://gortex.xyz/gmcplugins -->
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- gortex | https://g-world.fun -->
+
 <div align="center">
 
 # GMCPlugins
 
-### Бесплатные авторские плагины для Minecraft-серверов
+Бесплатные авторские плагины для Minecraft-серверов от [gortex](https://gortex.xyz).
 
-**Создано [gortex](https://gortex.xyz) · Распространяется бесплатно**
-
-[🌐 Сайт проекта](https://gortex.xyz/gmcplugins) · [📦 Актуальные версии](https://gortex.xyz/gmcplugins)
+[Сайт проекта](https://gortex.xyz/gmcplugins)
 
 </div>
 
----
+## Каталог
 
-## О проекте
+Сборки в колонке «Скачать» опубликованы как предварительные выпуски.
 
-**GMCPlugins** — коллекция бесплатных авторских плагинов для Minecraft-серверов от **gortex**.
-
-Здесь публикуются плагины, разработанные для расширения возможностей серверов и добавления новых игровых механик. Каждый плагин — отдельный проект со своей документацией, обновлениями и инструкцией по установке.
-
-## ⚠️ Обязательная зависимость: g-core
-
-Все плагины GMCPlugins используют общую библиотеку **`g-core`**.
-
-> **ВАЖНО:** `g-core` обязателен для работы **каждого** плагина GMCPlugins. **Без установленного `g-core` ни один плагин GMCPlugins работать не будет.**
-
-Перед установкой любого плагина обязательно установите совместимую версию `g-core`.
+| Плагин | Назначение | Платформа | Скачать | Документация |
+| --- | --- | --- | --- | --- |
+| [G-Core](https://github.com/EminGame5392/G-Core) | Общее ядро и API | Paper/Purpur, Velocity | [Releases](https://github.com/EminGame5392/G-Core/releases) | [Wiki](https://github.com/EminGame5392/G-Core/wiki) |
+| [G-Combat](https://github.com/EminGame5392/G-Combat) | Боевые метки и правила PvP | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-Combat/releases) | [Wiki](https://github.com/EminGame5392/G-Combat/wiki) |
+| [G-Arena](https://github.com/EminGame5392/G-Arena) | Дуэли и зона FFA | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-Arena/releases) | [Wiki](https://github.com/EminGame5392/G-Arena/wiki) |
+| [G-RTP](https://github.com/EminGame5392/G-RTP) | Случайная телепортация | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-RTP/releases) | [Wiki](https://github.com/EminGame5392/G-RTP/wiki) |
+| [G-PerformanceGuard](https://github.com/EminGame5392/G-PerformanceGuard) | Мониторинг нагрузки и ограничения воронок | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-PerformanceGuard/releases) | [Wiki](https://github.com/EminGame5392/G-PerformanceGuard/wiki) |
+| [G-Alchemist](https://github.com/EminGame5392/G-Alchemist) | Кастомное смешивание зелий | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-Alchemist/releases) | [Wiki](https://github.com/EminGame5392/G-Alchemist/wiki) |
+| [G-Crafts](https://github.com/EminGame5392/G-Crafts) | Кастомные рецепты, в том числе для верстака и наковальни | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-Crafts/releases) | [Wiki](https://github.com/EminGame5392/G-Crafts/wiki) |
+| [G-TNT](https://github.com/EminGame5392/G-TNT) | Настройка разрушения блоков при взрывах TNT | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-TNT/releases) | [Wiki](https://github.com/EminGame5392/G-TNT/wiki) |
+| [G-Scarcity](https://github.com/EminGame5392/G-Scarcity) | Квоты добычи, лута и крафта | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-Scarcity/releases) | [Wiki](https://github.com/EminGame5392/G-Scarcity/wiki) |
+| [G-StaffMode](https://github.com/EminGame5392/G-StaffMode) | Временные права персонала | Paper/Purpur | [Releases](https://github.com/EminGame5392/G-StaffMode/releases) | [Wiki](https://github.com/EminGame5392/G-StaffMode/wiki) |
+| [G-Access](https://github.com/EminGame5392/G-Access) | Временный допуск к серверам в сети | Velocity | [Releases](https://github.com/EminGame5392/G-Access/releases) | [Wiki](https://github.com/EminGame5392/G-Access/wiki) |
 
 ## Установка
 
-1. Перейдите в репозиторий нужного плагина или на [сайт GMCPlugins](https://gortex.xyz/gmcplugins).
-2. Скачайте актуальную совместимую версию **`g-core`**.
-3. Скачайте нужный плагин и ознакомьтесь с инструкцией в его репозитории.
-4. Установите `g-core` и плагин согласно инструкциям, затем запустите или перезапустите сервер.
-5. Убедитесь, что оба компонента загрузились без ошибок.
+1. Откройте страницу выпуска нужного плагина и проверьте требования к версии сервера, Java и G-Core.
+2. Для Paper/Purpur 1.16.5 установите совместимый G-Core `-legacy.jar`. Для G-Access установите G-Core `-velocity.jar` на прокси. G-Arena дополнительно требует G-Combat.
+3. Скачайте JAR плагина из раздела **Assets** и сверьте контрольную сумму с `SHA256SUMS`.
+4. Поместите JAR в папку `plugins/` соответствующего сервера или прокси, перезапустите его и настройте плагин по Wiki.
 
-> Требования к версии Minecraft и серверному ПО, а также дополнительные зависимости уточняйте в репозитории конкретного плагина.
+## Обратная связь
 
-## 📥 Где скачать актуальные версии?
+Ошибки и предложения по плагину оставляйте в Issues его репозитория. Укажите версию плагина, серверное ПО, версию Java и шаги для воспроизведения. Для вопросов по каталогу используйте [Issues GMCPlugins](https://github.com/EminGame5392/GMCPlugins/issues).
 
-Актуальные версии **всех плагинов и библиотеки `g-core`** публикуются:
+## Лицензия
 
-- **В репозиториях соответствующих проектов** — вместе с описанием и инструкциями.
-- **На официальном сайте:** [gortex.xyz/gmcplugins](https://gortex.xyz/gmcplugins).
-
-Используйте эти источники, чтобы получать актуальные и совместимые версии.
-
-## Автор
-
-**gortex**  
-Сайт: [gortex.xyz](https://gortex.xyz)
-
----
-
-<div align="center">
-
-**GMCPlugins — больше возможностей для Minecraft-сервера. Бесплатно.**
-
-</div>
+Код бесплатных плагинов распространяется по GPL-3.0-only. [Текст лицензии](LICENSE).
